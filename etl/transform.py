@@ -21,6 +21,6 @@ def transform_ventas(df: pd.DataFrame) -> pd.DataFrame:
     df["ingresos"] = df["unidades"] * df["precio_unitario"]
     df["margen"] = df["ingresos"] - df["importe_coste_total"]
 
-    print("Transformación completada")
+    print("Transformacion completada")
 
     return df

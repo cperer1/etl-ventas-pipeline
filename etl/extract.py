@@ -9,8 +9,8 @@ def extract_ventas(path_excel: str) -> pd.DataFrame:
     file_path = Path(path_excel)
     
     if not file_path.exists():
-        raise FileNotFoundError(f"El archivo {path_excel} no se encontró.")
+        raise FileNotFoundError(f"El archivo {path_excel} no se encontro.")
     
     df = pd.read_excel(file_path)
-    print(f"Datos extraídos: {df.shape[0]} filas, {df.shape[1]} columnas")
+    print(f"Datos extraidos: {df.shape[0]} filas, {df.shape[1]} columnas")
     return df
